@@ -1,2 +1,7 @@
-# SKAY-GAMES-WEB-2
-WEB OFICIAL SKAY GAMES 2
+Proyecto listo para subir a GitHub y conectar con Vercel.
+
+Pasos:
+1. Descomprimí este ZIP
+2. Subí todos los archivos a GitHub
+3. Importá el repo en Vercel
+4. Deploy
